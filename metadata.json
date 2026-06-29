@@ -1,0 +1,6 @@
+{
+  "name": "Słodki Świat Beaty",
+  "description": "Elegancka strona wizytówka i galeria realizcji dla pracowni tortów artystycznych Słodki Świat Beaty.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
