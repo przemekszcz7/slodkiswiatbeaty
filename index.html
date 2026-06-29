@@ -78,6 +78,9 @@
 
         html {
             scroll-behavior: smooth;
+            width: 100%;
+            max-width: 100vw;
+            overflow-x: hidden;
         }
 
         body {
@@ -85,6 +88,8 @@
             background-color: var(--color-white);
             color: var(--color-dark);
             line-height: 1.7;
+            width: 100%;
+            max-width: 100vw;
             overflow-x: hidden;
             -webkit-font-smoothing: antialiased;
         }
@@ -111,9 +116,16 @@
 
         /* Layout Container */
         .container {
+            width: 100%;
             max-width: 1200px;
             margin: 0 auto;
             padding: 0 2rem;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 1.25rem;
+            }
         }
 
         /* Section padding */
@@ -166,6 +178,13 @@
             margin: 0 auto;
         }
 
+        @media (max-width: 480px) {
+            .header-container {
+                padding: 0 1.25rem;
+                height: 75px;
+            }
+        }
+
         .logo-group {
             display: flex;
             align-items: center;
@@ -178,6 +197,14 @@
             border-radius: 50%;
             border: 1px solid var(--color-gold);
             object-fit: cover;
+            transition: var(--transition);
+        }
+
+        @media (max-width: 480px) {
+            .logo-img {
+                width: 38px;
+                height: 38px;
+            }
         }
 
         .logo-text {
@@ -191,6 +218,13 @@
             line-height: 1.1;
             color: var(--color-dark);
             letter-spacing: 0.08em;
+            transition: var(--transition);
+        }
+
+        @media (max-width: 480px) {
+            .logo-title {
+                font-size: 1.15rem;
+            }
         }
 
         .logo-subtitle {
@@ -200,6 +234,13 @@
             color: var(--color-gold);
             letter-spacing: 0.1em;
             margin-top: 2px;
+            transition: var(--transition);
+        }
+
+        @media (max-width: 480px) {
+            .logo-subtitle {
+                font-size: 0.65rem;
+            }
         }
 
         /* Desktop Nav */
@@ -356,6 +397,12 @@
             bottom: -5%;
             right: -5%;
             width: 35%;
+        }
+
+        @media (max-width: 768px) {
+            .hero-bg-ornament {
+                display: none !important;
+            }
         }
 
         .hero-grid {
